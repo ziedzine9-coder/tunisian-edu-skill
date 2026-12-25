@@ -28,7 +28,7 @@ skills/tunisian-edu/
 **Claude Code** (as a plugin, straight from this repository):
 
 ```
-/plugin marketplace add <owner>/<repo>
+/plugin marketplace add ziedzine9-coder/tunisian-edu-skill
 /plugin install tunisian-edu@tunisian-edu
 ```
 
