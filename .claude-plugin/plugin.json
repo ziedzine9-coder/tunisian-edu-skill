@@ -1,0 +1,7 @@
+{
+  "name": "tunisian-edu",
+  "description": "Write natural Tunisian Arabic (Derja) for educational content, and check texts for MSA words that should be Tunisian.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": ["tunisian", "arabic", "derja", "dialect", "education", "تونسي"]
+}

@@ -1,0 +1,198 @@
+# MSA (fusha) word or phrase	Tunisian alternatives (| separated, most common first)	level	note
+# level: strong = almost always replace in Tunisian speech; hint = depends on meaning or register, check by hand
+# --- question words ---
+ماذا	شنوّة|آش	strong
+لماذا	علاش	strong
+لمَ	علاش	strong
+متى	وقتاش	strong
+أين	وين	strong
+كم	قدّاش	hint	only as "how many / how much"
+هل	(احذفها)|زعمة	hint	Tunisian asks with intonation; زعمة = I wonder if
+أيّ	آما|أنا	hint	"which one" = آما واحد
+# --- time ---
+الآن	توّا	strong
+حالا	توّا|طول	strong
+غدا	غدوة	strong
+أمس	البارح	strong
+البارحة	البارح	strong
+دائما	ديما	strong
+أحيانا	ساعات|مرّات	strong
+أبدا	عمري ما|بالكلّ	hint
+لا يزال	مازال	strong
+ما زال	مازال	strong
+بعد ذلك	مبعد|بعد	strong
+ثم	مبعد|وبعد	hint
+عندما	كي|وقتلّي	strong
+حين	كي|وقتلّي	hint
+قبل قليل	تَوّا كي|قبيلة	hint
+# --- quantity / degree ---
+كثيرا	برشا	strong
+كثير	برشا	hint	adjective "many" = برشا
+كثيرة	برشا	hint
+جدا	برشا|ياسر	strong
+قليلا	شويّة	strong
+قليل	شويّة	hint
+فقط	برك|كهو	strong
+أيضا	زادة	strong
+كذلك	زادة|هكّا	hint
+كل شيء	كلّ شي|الكلّ	strong
+لا شيء	حتّى شي	strong
+شيء	حاجة	strong
+أشياء	حاجات	strong
+معا	مع بعضنا|مع بعضهم	strong
+تقريبا	تقريب|قريب	hint
+# --- connectors ---
+لكن	أما	strong
+لكنّ	أما	strong
+ولكن	أما	strong
+أو	وإلّا|ولّا	strong
+إذا	كان	strong
+إذ	خاطر	hint
+لأن	خاطر|على خاطر	strong
+لأنّ	خاطر|على خاطر	strong
+لذلك	هذاكا علاش|على هذا	strong
+مثل	كيف|كيما	strong
+مثلا	مثلا|كيما	hint	مثلا is fine in Tunisian too
+حتى	حتّى|باش	hint	"so that" = باش
+كي	باش	hint	"in order to" = باش (but كي = when in Tunisian)
+لكي	باش	strong
+من أجل	باش|على خاطر	strong
+بدون	بلاش|من غير	strong
+هكذا	هكّا	strong
+كيف	كيفاش	hint	only as the question "how?"; كيف = like/as is fine
+# --- demonstratives / pronouns ---
+هذه	هاذي	strong
+هؤلاء	هاذوما	strong
+ذلك	هذاكا|هاك	strong
+تلك	هاذيكا|هاك	strong
+أولئك	هاذوكم	strong
+هنا	هوني|هنا	hint
+هناك	غادي|لهيه	hint	"over there"; "there is" = فمّا
+يوجد	فمّا	strong
+توجد	فمّا	strong
+لا يوجد	ما فمّاش	strong
+لا توجد	ما فمّاش	strong
+الذي	اللي	strong
+التي	اللي	strong
+الذين	اللي	strong
+اللذان	اللي	strong
+نحن	أحنا	strong
+أنتم	إنتوما	strong
+أنتنّ	إنتوما	strong
+هم	هوما	strong
+هنّ	هوما	strong
+أنتَ	إنتِ|إنتي	strong	Tunisian uses إنتِ for both genders
+أنتِ	إنتِ|إنتي	strong
+# --- negation / modality ---
+ليس	موش|مش	strong
+ليست	موش|مش	strong
+لست	موش|مش	strong
+لسنا	موش|مش	strong
+لم	ما ...ش	hint	لم يفهم = ما فهمش
+لن	موش باش|ما ...ش	hint	لن أذهب = موش باش نمشي
+يجب	يلزم	strong
+يجب أن	يلزم	strong
+ينبغي	يلزم	strong
+سوف	باش	strong
+سـ	باش	hint	future prefix: سأذهب = باش نمشي
+نعم	إيه	strong
+حسنا	باهي	strong
+ربما	ينجّم|يمكن	strong
+# --- adjectives ---
+جيد	باهي	strong
+جيّد	باهي	strong
+جيدة	باهية	strong
+سيء	خايب	strong
+سيئ	خايب	strong
+سهل	ساهل	strong
+صعب	صعيب	strong
+جميل	مزيان|يهبّل|محلاه	hint
+جميلة	مزيانة|تهبّل|محلاها	hint
+سريع	فيسع|بالزربة	hint
+بسرعة	فيسع|بالزربة	strong
+ببطء	بالشويّة	strong
+صحيح	صحيح|بالحقّ	hint
+خطأ	غالط|غلطة	hint
+# --- verbs (common in lessons) ---
+أريد	نحبّ	strong
+نريد	نحبّو	strong
+تريد	تحبّ	strong
+يريد	يحبّ	strong
+أستطيع	نجّم|نِنجّم	strong
+نستطيع	نجّمو|نِنجّمو	strong
+تستطيع	تنجّم	strong
+يستطيع	ينجّم	strong
+يمكن	ينجّم|يمكن	hint
+يمكنك	تنجّم	strong
+يمكننا	نِنجّمو	strong
+انظر	شوف	strong
+انظري	شوفي	strong
+انظروا	شوفو	strong
+رأى	شاف	strong
+رأينا	شفنا	strong
+لاحظ	ردّ بالك|لاحظ	hint
+لاحظوا	ردّو بالكم|لاحظو	hint
+انتبه	ردّ بالك	strong
+انتبهوا	ردّو بالكم	strong
+ذهب	مشى	strong
+اذهب	إمشي	strong
+جاء	جا	strong
+تعال	إيجا	strong
+تعالوا	إيجاو	strong
+أعطى	عطى	strong
+أعطني	عطيني	strong
+أخذ	خذا	strong
+خذ	خوذ	strong
+جلس	قعد	strong
+اجلس	أقعد	strong
+وضع	حطّ	strong
+ضع	حطّ	strong
+ضعوا	حطّو	strong
+رجع	رجع	hint	same word
+عاد	رجع	hint
+ركض	جرى	strong
+تكلّم	حكى	strong
+تحدّث	حكى	strong
+نتحدث	نحكيو	strong
+استيقظ	فاق	strong
+نام	رقد	strong
+أكل	كلا	strong
+بحث	لوّج	strong
+ابحث	لوّج	strong
+وجد	لقى	strong
+وجدنا	لقينا	strong
+أغلق	سكّر	strong
+افتح	حلّ	strong
+فتح	حلّ	hint
+انتظر	استنّى	strong
+انتظروا	استنّاو	strong
+ساعد	عاون	strong
+ساعدني	عاونّي	strong
+تذكّر	تفكّر	strong
+تذكّروا	تفكّرو	strong
+اشترى	شرى	strong
+أعتقد	نظنّ|على بالي	strong
+أظن	نظنّ	strong
+عرف	عرف	hint	same word
+فعل	عمل	strong
+افعل	أعمل	strong
+لنبدأ	يا للّه نبداو	strong
+هيا	يا للّه|هيّا	strong
+هيّا بنا	يا للّه	strong
+# --- school words ---
+أطفال	صغار	strong
+تلاميذ	تلامذة	strong
+الأطفال	الصغار	strong
+التلاميذ	التلامذة	strong
+# --- added after testing ---
+أليس كذلك	موش هكّا|صحيح	strong	tag question: ...، موش هكّا؟
+إلى	لـ|ل	hint	شوفو إلى البيتزا = شوفو البيتزا / مشينا للدار
+مرحبا	عسلامة|أهلا	hint	
+شكرا	يعيشك|يعيشكم	hint	شكرا is also common
+من فضلك	يعيشك|بربّي	strong	
+أحسنتم	برافو عليكم|يعطيكم الصحّة	strong	
+أحسنت	برافو عليك|يعطيك الصحّة	strong	
+ممتاز	ممتاز|يعطيك الصحّة	hint	
+الآن سنرى	توّا نشوفو	strong	
+دعونا	يا للّه	strong	
+لنرى	نشوفو	strong	

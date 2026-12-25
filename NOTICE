@@ -1,0 +1,10 @@
+This project includes data derived from Barcha
+(https://github.com/wa3dbk/Barcha), used under the MIT License:
+
+  MIT License
+  Copyright (c) 2021 Waad Ben Kheder
+
+Derived files: skills/tunisian-edu/data/tn_freq.tsv (word counts computed from
+the Barcha YouTube, Facebook and forum texts; no original sentences are included)
+and skills/tunisian-edu/data/barcha_pairs.tsv (the Barcha English<->Tunisian
+translation pairs, reformatted).

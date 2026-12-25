@@ -1,0 +1,11 @@
+{
+  "name": "tunisian-edu",
+  "owner": { "name": "tunisian-edu contributors" },
+  "plugins": [
+    {
+      "name": "tunisian-edu",
+      "source": "./",
+      "description": "Natural Tunisian Arabic (Derja) for educational content: style guide, classroom phrases, an MSA→Tunisian checker and corpus lookups."
+    }
+  ]
+}
