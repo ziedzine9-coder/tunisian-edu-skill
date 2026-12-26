@@ -50,7 +50,7 @@ Tunisian: «علاش يلزمنا نردّو بالنا للمقام؟ خاطر 
 
 ## With video skills
 
-Write and check the script here first, then hand the checked text to the video skill (manim-lessons, video-explainer, lesson-pdf-to-video, animation-studio, hyperframes-video). On-screen lines: 6 to 10 words each. Text-to-speech voices read Tunisian with MSA vowels. For a voiceover script, follow `references/pronunciation.md`: curriculum terms with full MSA harakat, everyday words in Tunis dialect with no imala, sukun only on certain initial clusters. Captions keep the normal spelling. The user's ear is the judge; a human recording remains the most faithful option.
+Write and check the script here first, then hand the checked text to the video skill (manim-lessons, video-explainer, lesson-pdf-to-video, animation-studio, hyperframes-video). On-screen lines: 6 to 10 words each. Text-to-speech voices read Tunisian with MSA vowels. For a voiceover script, follow `references/pronunciation.md`: curriculum terms with full MSA harakat, everyday words in Tunis dialect with no imala, sukun only on certain initial clusters. Captions keep the normal spelling. The user's ear is the judge; a human recording remains the most faithful option. When the user says a word was pronounced wrong, fix it in the script, add a row to the corrections log at the end of `references/pronunciation.md` (and a general rule if it is one), and apply every logged correction to all later scripts.
 
 ## Data and credit
 

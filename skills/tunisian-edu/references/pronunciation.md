@@ -28,3 +28,13 @@ Captions keep the normal spelling (no sukun, no extra harakat). The marked-up ve
 ## 5. Checking
 
 No tool can judge the accent: let the user listen. Whisper transcription of the voice is a weak hint at best.
+
+## 6. Corrections log (from a native speaker, newest last)
+
+Each time the user flags a word that the voice says wrong, add one row here and apply it from then on. Never remove a row without the user asking.
+
+| date | heard (wrong) | correct | rule |
+|---|---|---|---|
+| 2026-12-26 | كين، الجي، سيهلة | كان، الجاي، ساهلة | no imala in Tunis dialect |
+| 2026-12-26 | لكسور | الكُسُور | curriculum terms in MSA with full harakat |
+| 2026-12-26 | إطعة، أسموها | قَطْعَة، قْطَع، نْقَسْموها | ق is a full qaf: put harakat on every ق word |
