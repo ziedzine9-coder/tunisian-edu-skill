@@ -17,6 +17,13 @@ The skill ships three tools (run them with `python3 -I`, from any folder):
 
 `<skill-dir>` below is the folder of this SKILL.md.
 
+## When to use Tunisian, and when not
+
+- **Lessons and educational explainers** (maths, science, language, revision): Tunisian dialect, with curriculum terms in MSA. This skill.
+- **Historical stories, legends, novels and narrated tales** (e.g. Elissa and Carthage, Hannibal, religious history): **Modern Standard Arabic**, not Tunisian. Do not run the Tunisian checker on them.
+
+This is the user's standing choice; follow it unless they ask otherwise for a specific video.
+
 ## Workflow
 
 1. **Pin down the audience.** Grade or age, subject, and where the text goes (on-screen captions need short lines; a voiceover can be longer). Ask once if it is not clear.

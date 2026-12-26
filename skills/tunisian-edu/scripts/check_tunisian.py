@@ -72,10 +72,11 @@ def analyse(text, lex, freq, keep):
                 break
             cands = [("", key)]
             first = key.split(" ", 1)
-            for p in PREFIXES:
+            common = n == 1 and key not in lex and freq.get(key, 0) >= 50  # e.g. كانت is a word, not ك + انت
+            for p in ([] if common else PREFIXES):
                 if first[0].startswith(p) and len(first[0]) > 2:
                     cands.append((p, " ".join([first[0][1:]] + first[1:])))
-            for pre, k in list(cands):
+            for pre, k in ([] if common else list(cands)):
                 f0 = k.split(" ", 1)
                 for p in PREFIXES2:
                     if f0[0].startswith(p) and len(f0[0]) > 2:
