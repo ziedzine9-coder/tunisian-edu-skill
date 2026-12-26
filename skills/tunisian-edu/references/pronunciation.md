@@ -17,10 +17,14 @@ Do not reduce their article («الكسور», never «لكسور»).
 - Keep the normal spelling of everything else (ردّو بالكم، توّا، برشا، موش، فمّا). Over-marking makes the voice worse.
 - Do not write the article as لْ in everyday words; the voice already reduces it enough.
 
-## 3. On-screen text
+## 3. The letter ق is always a full /q/
+
+Tunisians pronounce ق as a full qaf: قَطْعَة، قْطَع، قَدَّاش، نْقَسْموها. Some Arabic TTS voices have a Levantine accent and turn it into a glottal stop («إطعة», «أسموها»), which sounds Lebanese, not Tunisian. Put harakat on every word with ق in the voice script (قَطْعَة، القَطْعَة، قَدَّاش، نْقَسْمُوها); with full harakat the voice keeps the qaf. Prefer a voice whose accent is "modern standard".
+
+## 4. On-screen text
 
 Captions keep the normal spelling (no sukun, no extra harakat). The marked-up version is only for the voice.
 
-## 4. Checking
+## 5. Checking
 
 No tool can judge the accent: let the user listen. Whisper transcription of the voice is a weak hint at best.
