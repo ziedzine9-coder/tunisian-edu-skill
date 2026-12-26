@@ -32,7 +32,17 @@ skills/tunisian-edu/
 /plugin install tunisian-edu@tunisian-edu
 ```
 
-**claude.ai** (Settings → Capabilities → Skills → Upload): zip the `skills/tunisian-edu` folder and upload the zip.
+**claude.ai** (Settings → Capabilities → Skills → Upload): download the latest zip from https://github.com/ziedzine9-coder/tunisian-edu-skill/releases/latest/download/tunisian-edu.zip and upload it. It is rebuilt automatically after every change.
+
+## Keeping every copy up to date
+
+The GitHub repository is the single source of truth: every correction (style, lexicon, pronunciation log) is committed here.
+
+| where | how to get the latest version |
+|---|---|
+| Claude Code (computer) | `/plugin marketplace update tunisian-edu` |
+| Claude Code on the web | the plugin is fetched from GitHub when a session starts |
+| claude.ai | download the latest zip (link above), then in Settings → Skills remove the old `tunisian-edu` and upload the new zip |
 
 **Any agent**: copy `skills/tunisian-edu` into your skills folder (for Claude Code: `~/.claude/skills/`).
 
